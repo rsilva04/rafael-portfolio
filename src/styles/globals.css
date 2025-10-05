@@ -1,0 +1,6 @@
+/* Global resets or small tweaks that don't belong to Mantine tokens. */
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+img { max-width: 100%; display: block; }
+a { text-decoration: none; }
